@@ -1,0 +1,47 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# Vite / build outputs
+dist/
+build/
+
+# Environment files
+.env
+.env.*
+
+# TypeScript
+*.tsbuildinfo
+
+# Coverage
+coverage/
+coverage-final.json
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Prototype local build (if any)
+prototype/build/
+
+# Ignore generated images from design exports if not needed
+src/assets/*.png
+src/assets/*.jpg
+
+# Keep lockfiles tracked by default; uncomment to ignore
+# package-lock.json
+# yarn.lock
+
+node_modules

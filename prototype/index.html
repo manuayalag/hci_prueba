@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Prototipo - Dashboard Materias</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <h1>Mis Materias</h1>
+        <button id="btnAddCourse" class="btn primary">+ Agregar Materia</button>
+        <div class="courses-list" id="coursesList"></div>
+      </aside>
+
+      <main class="main">
+        <header class="main-header">
+          <h2 id="mainTitle">Resumen</h2>
+          <p class="muted">Selecciona una materia para ver detalles.</p>
+        </header>
+
+        <section id="contentArea" class="content">
+          <div class="empty">No hay materia seleccionada.</div>
+        </section>
+      </main>
+    </div>
+
+    <!-- Modales -->
+    <div id="modalBackdrop" class="modal-backdrop hidden">
+      <div class="modal" role="dialog" aria-modal="true">
+        <button class="modal-close" id="modalClose">✕</button>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
